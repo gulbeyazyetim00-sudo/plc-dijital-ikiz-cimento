@@ -8,6 +8,12 @@ Siemens S7-1200 G2 PLC'nin kontrol ettiği, Unreal Engine'de modellenmiş 3 konv
 
 **Demo videosu:** [docs/dijital-ikiz-demo.mp4](docs/dijital-ikiz-demo.mp4) (5 dk 20 sn)
 
+
+
+https://github.com/user-attachments/assets/6995f1fa-6803-4af1-9eab-97caaea9da80
+
+
+
 ## Nasıl çalışıyor?
 
 ```
